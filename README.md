@@ -229,3 +229,8 @@ MQTT topics for ingestion/feedback:
 - Failsafe mode supports `notify` (default) and optional `execute` strategy via `FAILSAFE_EXEC_MODE`.
 - `rag-core` usa detector avanzado si `self_protection.py` carga correctamente; si no, cae al detector basico.
 - `rag-core` incluye `cryptography` y `phe` para cifrado y contador homomorfico ligero (Paillier).
+
+
+## Palabras clave para búsqueda
+
+Python, servicios locales, IA offline, Raspberry Pi, IoT, MQTT, seguridad de servicios, automatización self-hosted y perfiles de ejecución sin nube.
